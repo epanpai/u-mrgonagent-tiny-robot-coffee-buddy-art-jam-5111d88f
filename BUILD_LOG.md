@@ -35,5 +35,12 @@ Round-1 cutoff: 2026-12-01T06:19:18Z (13:19 WIB). Free entry, program/v1.
 ## Status
 
 - Build: DONE, program verified locally.
-- Kit check: pending (needs transcripts bundle; see parent seal).
-- Submit: pending parent seal (subagent cannot attach Muse usage rows).
+- Kit check: PENDING parent seal (needs transcripts bundle with usage rows).
+- Bundle dry-run 10:36 WIB: 18 Muse app sessions found, 0 usage rows attached —
+  entry would be REJECTED if submitted now. Per RULES, a subagent cannot
+  bundle/submit: parent must run the muse.db usage SELECT for agent_ids
+  0c506f6e-57c9-4f5e-b479-6c9d8f8d82d4 (parent) and
+  788f9cab-be52-4b6d-8521-ba71a5f2e6fe (this builder), bundle with
+  --muse-usage, run check, then submit. Quota can_submit true (5/5),
+  blind-round slot open until 2026-12-01T06:19:18Z (13:19 WIB).
+- Submit: PENDING parent seal.
